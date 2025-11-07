@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Movie Ticket Booking</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Movie Ticket Booking</h1>
+
+    <!-- Movie Selection -->
+    <label for="movie">Select Movie:</label>
+    <select id="movie">
+      <option value="150">Avengers: Endgame (₹150)</option>
+      <option value="180">Spider-Man: No Way Home (₹180)</option>
+      <option value="200">KGF: Chapter 2 (₹200)</option>
+      <option value="250">Leo (₹250)</option>
+    </select>
+
+    <!-- Seat Layout -->
+    <div class="seat-layout">
+      <div class="screen">SCREEN</div>
+      <div class="row">
+        <div class="seat"></div><div class="seat"></div><div class="seat"></div><div class="seat"></div>
+        <div class="seat"></div><div class="seat"></div><div class="seat"></div><div class="seat"></div>
+      </div>
+      <div class="row">
+        <div class="seat"></div><div class="seat"></div><div class="seat"></div><div class="seat"></div>
+        <div class="seat"></div><div class="seat"></div><div class="seat"></div><div class="seat"></div>
+      </div>
+      <div class="row">
+        <div class="seat"></div><div class="seat"></div><div class="seat"></div><div class="seat"></div>
+        <div class="seat"></div><div class="seat"></div><div class="seat"></div><div class="seat"></div>
+      </div>
+    </div>
+
+    <!-- Booking Info -->
+    <div class="info">
+      <p>Total Seats: <span id="count">0</span></p>
+      <p>Total Price: ₹<span id="total">0</span></p>
+    </div>
+
+    <!-- Confirm Button -->
+    <button id="confirmBtn">Confirm Booking</button>
+
+    <!-- Payment Section -->
+    <div id="payment-section" class="hidden">
+      <h3>Choose Payment Method</h3>
+      <button id="cashBtn">Cash</button>
+      <button id="gpayBtn">GPay</button>
+    </div>
+
+    <!-- GPay PIN Section -->
+    <div id="gpay-section" class="hidden">
+      <h3>Enter GPay PIN</h3>
+      <input type="password" id="gpay-pin" maxlength="4" placeholder="Enter 4-digit PIN" />
+      <button id="payBtn">Pay Now</button>
+      <p id="payment-msg"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

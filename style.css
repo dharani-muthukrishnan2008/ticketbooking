@@ -1,0 +1,109 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #121212;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  background: #1e1e1e;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 255, 150, 0.4);
+  width: 400px;
+  max-width: 90%;
+}
+
+h1 { 
+  color: #00ff99; 
+}
+
+label, select { 
+  font-size: 16px; margin: 10px; 
+}
+
+select {
+  padding: 5px; border-radius: 8px; 
+}
+
+.seat-layout { 
+  margin-top: 20px; 
+}
+
+.screen {
+  background: #00ff99;
+  color: black;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+}
+
+.seat {
+  background: gray;
+  height: 25px;
+  width: 25px;
+  margin: 4px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.seat.selected { 
+  background: green; 
+}
+.seat.booked { 
+  background: red; cursor: not-allowed; 
+}
+
+.seat:hover:not(.booked) {
+   transform: scale(1.1); 
+  }
+
+.info {
+   margin-top: 20px; 
+  }
+
+button {
+  background: #00ff99;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+button:hover { 
+  background: #00cc7a; 
+}
+
+.hidden { 
+  display: none; 
+}
+
+#gpay-section, #payment-section {
+   margin-top: 20px; 
+  }
+
+#gpay-section input {
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+  text-align: center;
+  font-size: 16px;
+  outline: none;
+}
+
+#payment-msg { 
+  color: red; margin-top: 10px; 
+}
